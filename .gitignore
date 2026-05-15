@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Database backups (Large files)
+db/
+
+# Temp files
+*.pdf
+*.zip
+temp/
+
+# IDEs
+.vscode/
+.idea/
